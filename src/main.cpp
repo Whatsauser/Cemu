@@ -55,7 +55,7 @@ extern "C"
 #endif
 
 std::atomic_bool g_isGPUInitFinished = false;
-
+// DO NOT PULL THIS CHANGE, I'm just trying to get a action running to test
 std::wstring executablePath;
 
 // some implementations of _putenv dont copy the string and instead only store a pointer
